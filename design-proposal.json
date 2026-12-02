@@ -1,0 +1,18 @@
+{
+  "site": "balanganluxuryglamping",
+  "industry": "luxury-glamping",
+  "style": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#16 3D / Spatial UI"],
+    "layout": ["#62 Asymmetric Grid Design", "#65 Immersive Full-Screen"],
+    "interaction": ["#72 Scroll-Triggered Animation", "#71 Micro-interaction-Driven"]
+  },
+  "fonts": ["SF Pro Display"],
+  "palette": ["#0f5f5c", "#efe6d8"],
+  "hero": "full-bleed aerial photograph with a deep arched image mask, oversized lower-left wordmark-scale headline and compact ratings",
+  "sections": ["aerial arch hero", "interactive room explorer with vertical selectors", "asymmetric interior photography mosaic", "day-night full-bleed pool", "gym diptych and amenity index", "wellness triptych", "cinematic guest quote carousel", "aerial location split", "FAQ accordion", "compact booking split and footer"],
+  "motifs": ["canvas tent arch", "curved pool edge"],
+  "components": ["RoomExplorer", "PoolMode", "ReviewCarousel", "ScrollScenes", "BookingForm"],
+  "header": "sticky ivory, original text wordmark left, concise navigation right",
+  "footer": "compact deep teal with aligned wordmark, contact and navigation"
+}

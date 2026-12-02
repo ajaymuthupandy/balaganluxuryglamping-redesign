@@ -1,0 +1,54 @@
+{
+  "site": "balanganluxuryglamping",
+  "originalUrl": "https://balanganluxuryglamping.com",
+  "originalDomain": "balanganluxuryglamping.com",
+  "siteType": "single-page",
+  "industry": "luxury-glamping",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "SF Pro Display",
+    "allowed": ["SF Pro Display", "SF Pro Text", "system-ui"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#0f5f5c", "#efe6d8"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.2,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": [".fly-through", ".slider-section"]
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": true,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#16 3D / Spatial UI"],
+    "layout": ["#62 Asymmetric Grid Design", "#65 Immersive Full-Screen"],
+    "interaction": ["#72 Scroll-Triggered Animation", "#71 Micro-interaction-Driven"]
+  },
+  "notes": [
+    "Original wordmark is text set in the SF/system display font; no separate logo file exists.",
+    "User requested the original site's exact scroll-scrubbed drone image sequences; dedicated sticky fly-through tracks are allowed."
+  ]
+}
